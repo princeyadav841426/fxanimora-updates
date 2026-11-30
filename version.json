@@ -1,7 +1,11 @@
 {
-  "version": "26.24",
-  "notes": "Free version in every tab, Gumroad keys",
-  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.24.zxp",
+  "version": "26.25",
+  "notes": "New store link and one-click updates",
+  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.25.zxp",
+  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.25.zxp",
+  "sha256": "08d990904e3f2e49041ac623deb438c9ab216715c5962bb94ee7a030fe1c7fad",
+  "size": 1728453,
+  "sig": "BFwJnCN5//dwQDC3jestoY4cSGdPuiZYxtleNjRzKQDTaMNVbXPN5U3ZMulCogHk3xGzgnrT/YFp27KbnwZMBw==",
   "base": "",
   "files": []
 }
