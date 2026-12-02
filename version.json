@@ -1,11 +1,11 @@
 {
-  "version": "26.26",
-  "notes": "Updates now install and reload in one click",
-  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.26.zxp",
-  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.26.zxp",
-  "sha256": "26af6ffe8fd8fc56b67301a48dd2fbb383de8c129244c3d7e8269d1eb398a281",
-  "size": 1728764,
-  "sig": "6xymk8fkV5A65MZ0fBGwTpIZN9J/YqV556ysFJTK8qpx7JuVFg+CAvJeNeEvQdvSlSpfNQ1YgUmhSGN1I989CA==",
+  "version": "26.27",
+  "notes": "Faster effects: drag two keyframes to set the speed. New trim buttons, name-only hover text, new precomp icons, cleaner licence window.",
+  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.27.zxp",
+  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.27.zxp",
+  "sha256": "c167c92772ccc6fa9cf6973a7b6bc7a4e59fae314a76422b94afd977b6d6af76",
+  "size": 1733873,
+  "sig": "tQUbtwy3kQREZz3WOOzbYpCLC4XP6L1E9ko9VmBmfgjDfcLLBqMsp6kgWa8YbHBnwMtHfiL/jwmC5xDRFsBxDw==",
   "base": "",
   "files": [],
   "licenseServer": "https://genovix-license.vercel.app"
