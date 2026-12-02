@@ -1,11 +1,11 @@
 {
-  "version": "26.27",
-  "notes": "Faster effects: drag two keyframes to set the speed. New trim buttons, name-only hover text, new precomp icons, cleaner licence window.",
-  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.27.zxp",
-  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.27.zxp",
-  "sha256": "c167c92772ccc6fa9cf6973a7b6bc7a4e59fae314a76422b94afd977b6d6af76",
-  "size": 1733873,
-  "sig": "tQUbtwy3kQREZz3WOOzbYpCLC4XP6L1E9ko9VmBmfgjDfcLLBqMsp6kgWa8YbHBnwMtHfiL/jwmC5xDRFsBxDw==",
+  "version": "26.29",
+  "notes": "Align works in every comp size. New Roll Up Counter and a real Bounce In. Transitions: drag the layer ends to change the speed. Curves work as a speed graph.",
+  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.29.zxp",
+  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.29.zxp",
+  "sha256": "1d056c4223efe75173a4c94a1fd62ed47ab80148b934ab91b70b2e75f288e706",
+  "size": 1749046,
+  "sig": "3fOxDO+29mLL3YTjtNzFW5dPaWXKKNsCGmqgVf16VZz2x3KeGQ2HBgReeKdGl1PV6y4Jy9T7wk1/hBofPPIoAg==",
   "base": "",
   "files": [],
   "licenseServer": "https://genovix-license.vercel.app"
