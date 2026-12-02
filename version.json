@@ -7,5 +7,6 @@
   "size": 1728764,
   "sig": "6xymk8fkV5A65MZ0fBGwTpIZN9J/YqV556ysFJTK8qpx7JuVFg+CAvJeNeEvQdvSlSpfNQ1YgUmhSGN1I989CA==",
   "base": "",
-  "files": []
+  "files": [],
+  "licenseServer": "https://genovix-license.vercel.app"
 }
