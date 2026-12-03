@@ -1,11 +1,11 @@
 {
-  "version": "26.30",
-  "notes": "Curve handles drag again inside After Effects. Saved tab: make your own categories and drag comps onto them; a comp can sit in several, hold Option to copy instead of move, drop on All to take it out. Tools: Glow comes first and every group opens and closes, the panel remembers which. Push, Wipe, Circle Wipe, Dip to Black and Layer Glitch moved to Motion, In / Out. Text has a Numbers chip with the two counters.",
-  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.30.zxp",
-  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.30.zxp",
-  "sha256": "947d3d42f4f8cc10f8946b6a0e616c2f9515cde6b0240ec6d9044ac464b42bda",
-  "size": 1752280,
-  "sig": "YqqzgViWnIAPkC4HXZAL2ND9LUFhrVTnxqgMfg9CfW6cnuZoMJlkppfAKj2oJauHiYERWIbYrbgYReus1l3LAQ==",
+  "version": "26.32",
+  "notes": "Fixes the Variable expected error that v26.31 showed when After Effects opened. Glow 1, 2 and 3 are now your own: set a glow, press Save, pick a slot (defaults: Radius 1000 / Exposure 0.1 / Threshold 25 and Radius 500 / Exposure 0.07 / Threshold 25). The curve editor works like After Effects: handles stop at the middle, the top is no longer cut off, points snap. Subtler corners everywhere, and the licence window shows the Genovix logo with a white check. Also from v26.31: Save Comp picks the clearest frame and leaves the project saved, Slide + Bounce frequency 2, nulls with motion blur, camera null above the camera.",
+  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.32.zxp",
+  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.32.zxp",
+  "sha256": "69c3f071356b0bdfebe65538037f80a4cbe79b90e72e9f8a3025cdd144590b4b",
+  "size": 1756397,
+  "sig": "OF3zc6XB7s6H1+z1X00+wQZVIurlxEpe6cw3Xc0Z/wNyMgwWicvduhfaCtuVGBCGl41bOWBkqsCJw9/yEjIiCg==",
   "base": "",
   "files": [],
   "licenseServer": "https://genovix-license.vercel.app"
