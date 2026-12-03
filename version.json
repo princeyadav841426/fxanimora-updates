@@ -1,11 +1,11 @@
 {
-  "version": "26.29",
-  "notes": "Align works in every comp size. New Roll Up Counter and a real Bounce In. Transitions: drag the layer ends to change the speed. Curves work as a speed graph.",
-  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.29.zxp",
-  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.29.zxp",
-  "sha256": "1d056c4223efe75173a4c94a1fd62ed47ab80148b934ab91b70b2e75f288e706",
-  "size": 1749046,
-  "sig": "3fOxDO+29mLL3YTjtNzFW5dPaWXKKNsCGmqgVf16VZz2x3KeGQ2HBgReeKdGl1PV6y4Jy9T7wk1/hBofPPIoAg==",
+  "version": "26.30",
+  "notes": "Curve handles drag again. Saved tab: your own categories with drag and drop. Tools: Glow first, every group opens and closes. Push, Wipe, Circle Wipe, Dip to Black and Layer Glitch moved to Motion. Text: new Numbers chip.",
+  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.30.zxp",
+  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.30.zxp",
+  "sha256": "947d3d42f4f8cc10f8946b6a0e616c2f9515cde6b0240ec6d9044ac464b42bda",
+  "size": 1752280,
+  "sig": "YqqzgViWnIAPkC4HXZAL2ND9LUFhrVTnxqgMfg9CfW6cnuZoMJlkppfAKj2oJauHiYERWIbYrbgYReus1l3LAQ==",
   "base": "",
   "files": [],
   "licenseServer": "https://genovix-license.vercel.app"
