@@ -1,11 +1,11 @@
 {
-  "version": "26.32",
-  "notes": "Fixes the Variable expected error that v26.31 showed when After Effects opened. Glow 1, 2 and 3 are now your own: set a glow, press Save, pick a slot (defaults: Radius 1000 / Exposure 0.1 / Threshold 25 and Radius 500 / Exposure 0.07 / Threshold 25). The curve editor works like After Effects: handles stop at the middle, the top is no longer cut off, points snap. Subtler corners everywhere, and the licence window shows the Genovix logo with a white check. Also from v26.31: Save Comp picks the clearest frame and leaves the project saved, Slide + Bounce frequency 2, nulls with motion blur, camera null above the camera.",
-  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.32.zxp",
-  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.32.zxp",
-  "sha256": "69c3f071356b0bdfebe65538037f80a4cbe79b90e72e9f8a3025cdd144590b4b",
-  "size": 1756397,
-  "sig": "OF3zc6XB7s6H1+z1X00+wQZVIurlxEpe6cw3Xc0Z/wNyMgwWicvduhfaCtuVGBCGl41bOWBkqsCJw9/yEjIiCg==",
+  "version": "26.34",
+  "notes": "",
+  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.34.zxp",
+  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.34.zxp",
+  "sha256": "03878ff6945a8e5e9745bd91868f5dbea71782de91432caa21a116522f0f23db",
+  "size": 1766208,
+  "sig": "Hvld0PZepsMj/Jtz+mWj1TrO4R3Opr1AIofQpvAvB0WVTNymiBEIFoWpyxiAH9kpQCKVlRWM99Yal+xvTVPcCw==",
   "base": "",
   "files": [],
   "licenseServer": "https://genovix-license.vercel.app"
