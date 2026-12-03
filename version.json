@@ -1,11 +1,11 @@
 {
-  "version": "26.30",
-  "notes": "Curve handles drag again. Saved tab: your own categories with drag and drop. Tools: Glow first, every group opens and closes. Push, Wipe, Circle Wipe, Dip to Black and Layer Glitch moved to Motion. Text: new Numbers chip.",
-  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.30.zxp",
-  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.30.zxp",
-  "sha256": "947d3d42f4f8cc10f8946b6a0e616c2f9515cde6b0240ec6d9044ac464b42bda",
-  "size": 1752280,
-  "sig": "YqqzgViWnIAPkC4HXZAL2ND9LUFhrVTnxqgMfg9CfW6cnuZoMJlkppfAKj2oJauHiYERWIbYrbgYReus1l3LAQ==",
+  "version": "26.31",
+  "notes": "Save Comp picks the clearest frame for the card picture and leaves your project saved. Slide + Bounce bounces at frequency 2. New nulls come with motion blur on, and the camera null sits above the camera.",
+  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.31.zxp",
+  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.31.zxp",
+  "sha256": "1d00a57d1149517aabc4fffd9bbc2af6dda9e33f1df3e4bc987b1d7e326d5b85",
+  "size": 1753687,
+  "sig": "nAQ9Tz4XmUREBFOahoAY8Xm61f7taDOkFYL6OePUQ3icbHRNhfeUfEYGuWTNipY3K3f/1RMNHNCce8SPa5wtDw==",
   "base": "",
   "files": [],
   "licenseServer": "https://genovix-license.vercel.app"
