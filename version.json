@@ -1,11 +1,11 @@
 {
-  "version": "26.44",
-  "notes": "Auto Captions: 43 caption styles in Trending, Social, Business and Retro",
-  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.44.zxp",
-  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.44.zxp",
-  "sha256": "200860add6bf8ad3e8a717fe7c75c2d719744508f488bc79ecd427f6265e13d5",
-  "size": 12100008,
-  "sig": "8RzZLqAMUNuOoosv4Jl6zmmdRZ7E2K5kNE3Ze0Xp02CwyVS/B4HzHjzf1pbVGMNj6z6PtlYAFWoClo4NEQgXBA==",
+  "version": "26.46",
+  "notes": "",
+  "download": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.46.zxp",
+  "zxp": "https://raw.githubusercontent.com/princeyadav841426/fxanimora-updates/main/download/Genovix%20v26.46.zxp",
+  "sha256": "770ad9d398a39bb1e3f5134e0c927a634fd057ab737dbf8b1c31daa1575cec52",
+  "size": 12158377,
+  "sig": "APQSWHTzf/Z/L6Zb0ZcW9Jodw5X6PL5WvJzBI2MESwsMiAU6JbPIdr6cJDXfYjh3pGZtMIuAe69BIs1e9uj9AQ==",
   "base": "",
   "files": [],
   "licenseServer": "https://genovix-license.vercel.app"
