@@ -1,11 +1,11 @@
 {
-  "version": "26.50",
+  "version": "26.51",
   "notes": "",
-  "download": "https://cdn.jsdelivr.net/gh/princeyadav841426/fxanimora-updates@20f4d19562a7ae3b3630a7074269b76c5376cb4c/download/Genovix%20v26.50.zxp",
-  "zxp": "https://cdn.jsdelivr.net/gh/princeyadav841426/fxanimora-updates@20f4d19562a7ae3b3630a7074269b76c5376cb4c/download/Genovix%20v26.50.zxp",
-  "sha256": "99ea806ddd529daec9e0c1efbb92ef5fd43d0e30c87da54668e555d347710b0e",
-  "size": 11076022,
-  "sig": "TsIHAetvNpfM0eZkSsqYNshWIHFFnKog8XrbR8OyVlbrpN8OdaQqFyUKHsyseINpZtTW0rRQthToaEcL6rFoAw==",
+  "download": "https://cdn.jsdelivr.net/gh/princeyadav841426/fxanimora-updates@d1f8a97b31d81666e7a8518aee05e86b875cd077/download/Genovix%20v26.51.zxp",
+  "zxp": "https://cdn.jsdelivr.net/gh/princeyadav841426/fxanimora-updates@d1f8a97b31d81666e7a8518aee05e86b875cd077/download/Genovix%20v26.51.zxp",
+  "sha256": "382f62639c4c224b816e039d510fd38ab51fdced00a25607845971c8934ca997",
+  "size": 11179059,
+  "sig": "EysoEn00MVI1ppYmiJNhAxV6KiA5yoeb7cn/zcbmC0DUU1++G52ax5dHIkmPZlUGwI0KzR6psahLvSRi5ix0CQ==",
   "base": "",
   "files": [],
   "licenseServer": "https://genovix-license.vercel.app"
